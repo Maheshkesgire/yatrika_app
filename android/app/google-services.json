@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "492703451950",
+    "project_id": "yatrika-cc40f",
+    "storage_bucket": "yatrika-cc40f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492703451950:android:9d0fd612cd2d4814a588bf",
+        "android_client_info": {
+          "package_name": "com.example.yatrika_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwh6ktQ_B-coY7AUD7SMT2wJ8KfHcm-OU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
